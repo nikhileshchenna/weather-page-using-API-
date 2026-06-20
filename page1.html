@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>Weather Page</title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="page1.css">
+    </head>
+    <body>
+
+        <div id="mainpage">
+            <div id="nav-bar">
+                <img src="" id="logo">
+                <a id="temp"  href="#temp-box">Temperature</a>
+                 <a id="temp" href="#humidity">Humidity</a>
+                  <a id="temp" href="#time">Time</a>
+                   <a id="temp" href="#rain">Rain</a>
+                <!-- <h1>Weather Page</h1> -->
+                
+            </div>
+
+            <input id="search" type="text" placeholder="Enter City Name" >
+             <button id="sbtbtn">Search</button>
+            
+            <div section="temp-box" id="temp-box" >
+                <div id="city"></div>
+                <div id="temperature"></div>
+            </div>
+
+            <div id="others-box" >
+
+                <div id="population">Population</div>
+                 <div id="isday" section="time">
+                    Is Day
+                 </div>
+                  <div id="windspeed" section="rain">Rain</div>
+                  
+
+            </div>
+
+        </div>
+
+   
+<!-- <div style="position: fixed ;z-index: 100; left: 390px; top:230px; color:azure;">City</div>
+<div style="position: fixed ;z-index: 100; left: 930px; top:230px; color:azure;">Temperature</div> -->
+<div id="popup">
+    <div id="alertcard">⚠️ City not found <br><br> Please Check spelling and try agian</div>
+    <button id="xbtn">x</button>
+</div>
+       
+        
+        <script src="page1.js" async defer></script>
+    </body>
+</html>
